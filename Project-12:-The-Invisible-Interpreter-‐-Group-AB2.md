@@ -4,7 +4,7 @@ We will build a conversation helper that gives short translations when a user ne
 ## Members
 
 - Heinrich Daryll Nuguid - Project Manager & Documentation Lead
-- Jakub Mittner 
+- Jakub Mittner  - Design Lead
 - Sami Bakry
 - Mohamed Hesham Mohamed Ibrahim Mohamed Hassanien
 - God'Splan Sihlelelwe Nhlanhla Hlophe
