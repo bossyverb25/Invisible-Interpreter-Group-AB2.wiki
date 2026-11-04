@@ -1,1 +1,1 @@
-Welcome to the HCI-Group-Project wiki!
+Check out the main project -->
