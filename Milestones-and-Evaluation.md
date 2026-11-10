@@ -6,7 +6,8 @@
 - Milestone 5 (Week 8):
 
 ## Timeline (Stand in for now):
-<img width="861" height="508" alt="Timeline" src="https://github.com/user-attachments/assets/7a079bb3-e8d9-4da7-a747-587bdec7047a" />
+<img width="600" height="371" alt="Group AB2 Milestones" src="https://github.com/user-attachments/assets/e0f1001d-b371-45b8-b07f-08d8f7c95cf3" />
+
 
 
 ## Evaluation
