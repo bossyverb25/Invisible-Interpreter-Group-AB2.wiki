@@ -7,6 +7,7 @@ We will build a conversation helper that gives short translations when a user ne
 - Jakub Mittner  - Design Lead & Implementation Lead
 - Sami Bakry - Research Lead
 - Mohamed Hesham Mohamed Ibrahim Mohamed Hassanien - Evaluation Lead
+- Can Turkuner - Evaluation Lead
 - God'Splan Sihlelelwe Nhlanhla Hlophe - Documentation Lead
 
 ## Prototype Scope
