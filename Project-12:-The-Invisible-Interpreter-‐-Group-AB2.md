@@ -3,7 +3,7 @@ We will build a conversation helper that gives short translations when a user ne
 
 ## Members
 
-- Heinrich Daryll Nuguid - Project Manager & Documentation Lead 
+- Heinrich Daryll Nuguid - Project Manager & Documentation Lead, (+ Evaluation Lead [as of Week 8])
 - Jakub Mittner  - Design Lead & Implementation Lead
 - Sami Bakry - Research Lead
 - Mohamed Hesham Mohamed Ibrahim Mohamed Hassanien - Evaluation Lead
