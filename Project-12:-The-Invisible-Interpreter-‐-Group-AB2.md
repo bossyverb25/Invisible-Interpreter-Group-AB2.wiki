@@ -10,9 +10,4 @@ We will build a conversation helper that gives short translations when a user ne
 - Can Turkuner - Evaluation Lead
 - God'Splan Sihlelelwe Nhlanhla Hlophe - Documentation Lead
 
-## Prototype Scope
 
-We will build a simple interface that plays or displays a conversation. It will have two modes:
-
-- Full Translation Mode: Every line is translated.
-- Selective Help Mode: Pretty much a 'Need Help' button to reveal a short hint for the current line. 
